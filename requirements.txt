@@ -1,3 +1,6 @@
+# Stage 1 — Pinterest scraper
+playwright>=1.44.0
+
 # Stage 2 — Gemini design extractor
 google-genai>=1.0.0
 Pillow>=10.0.0
