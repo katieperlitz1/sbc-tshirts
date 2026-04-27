@@ -1,0 +1,9 @@
+# Stage 2 — Gemini design extractor
+google-genai>=1.0.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# Stage 2 legacy — gemini_tool.py browser automation (teammate's tool)
+selenium==4.41.0
+undetected-chromedriver==3.5.5
+pyperclip==1.11.0

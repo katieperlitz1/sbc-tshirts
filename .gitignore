@@ -1,0 +1,24 @@
+# secrets
+.env
+
+# generated outputs
+sbc/flat/
+sbc/out/
+downloads/
+
+# logs & debug
+*.log
+sbc/diagnostics/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macos
+.DS_Store
+
+# claude worktrees
+.claude/
