@@ -9,6 +9,7 @@ Everything is in `gemini_tool.py`. There's no package, no setup.py, no framework
 ```
 sbc/
 ├── gemini_tool.py         # the whole thing (~3300 lines)
+├── stage3_printify_etsy_publisher.py  # Printify/Etsy publishing workflow
 ├── requirements.txt       # pip deps
 ├── README.md              # this file
 ├── dog.jpg                # test asset for --image
