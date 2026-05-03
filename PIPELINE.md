@@ -58,6 +58,20 @@ A fully automated pipeline that discovers trending t-shirt designs on Pinterest,
 
 **Output:** Printify draft product IDs linked to each design.
 
+### Current Stage 3 Implementation
+
+The repository now includes a concrete Stage 3 publisher at `sbc/stage3_printify_etsy_publisher.py`.
+
+Current behavior:
+1. Reads local design images from a configured folder.
+2. Uploads each design to Printify.
+3. Creates a unisex short-sleeve shirt product.
+4. Generates Etsy-style title, tags, and short description automatically.
+5. Waits for Printify product images/mockups to finish processing.
+6. Publishes the product to the connected Etsy sales channel.
+
+This implementation is currently optimized for meme / Gen Z humor shirt listings and assumes a connected Printify-to-Etsy store.
+
 ---
 
 ### Stage 4: AI-Generated Etsy Listing Copy
